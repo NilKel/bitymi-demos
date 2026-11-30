@@ -738,6 +738,33 @@
                     <div class="meta"><span class="size">21 MB</span> · Mip-NeRF 360 · typeD codebook atlas (BC7 / ASTC) + BPLY</div>
                 </div>
             </a>
+            <!-- Bonsai learned visibility cones A/B (2026-11-30): nest-splatting --learn_cull, lambda 0.03, Adam eps 1e-15, 3k-iteration
+                 atlas-only finetune of the e3rd raw-probe bake (run lcull_bonsai_lc0.03_e15). ONE bundle, two cards: the cones ride as a
+                 kind-6 chunk and the second card only adds ?cones=0 (same as the panel toggle "Learned cones"). Baked bench on the 37
+                 held-out test views, RTX 5090 CUDA: cones 32.54 dB / LPIPS 0.168 at 1194 FPS with 36.5 % of the 92k surfels dropped per
+                 view; cones off 32.57 dB / 0.168 at 1131 FPS. -->
+            <a class="demo" data-invariant="true"
+               data-bc7-hf="https://huggingface.co/datasets/Nilkel/bitymi-demos/resolve/main/mip_360/bonsai_lcull03_e3rdraw.bitymi"
+               data-astc-hf="https://huggingface.co/datasets/Nilkel/bitymi-demos/resolve/main/mip_360/bonsai_lcull03_e3rdraw_astc.bitymi"
+               data-bc7-mb="22" data-astc-mb="22"
+               href="viewer/index.html?bundle=https://huggingface.co/datasets/Nilkel/bitymi-demos/resolve/main/mip_360/bonsai_lcull03_e3rdraw.bitymi">
+                <img class="thumb" src="static/thumbs/bonsai.jpg" alt="Bonsai · e3rd raw probe · learned cones ON" loading="lazy">
+                <div class="text">
+                    <div class="title">Bonsai · learned cones ON</div>
+                    <div class="meta"><span class="size">22 MB</span> · Mip-NeRF 360 · per-surfel learned cull cones (&lambda; 0.03) · 36.5 % of 92k surfels dropped per test view · 32.54 dB / LPIPS 0.168 · 1194 FPS (5090, CUDA) · toggle "Learned cones" in the panel</div>
+                </div>
+            </a>
+            <a class="demo" data-invariant="true"
+               data-bc7-hf="https://huggingface.co/datasets/Nilkel/bitymi-demos/resolve/main/mip_360/bonsai_lcull03_e3rdraw.bitymi"
+               data-astc-hf="https://huggingface.co/datasets/Nilkel/bitymi-demos/resolve/main/mip_360/bonsai_lcull03_e3rdraw_astc.bitymi"
+               data-bc7-mb="22" data-astc-mb="22"
+               href="viewer/index.html?bundle=https://huggingface.co/datasets/Nilkel/bitymi-demos/resolve/main/mip_360/bonsai_lcull03_e3rdraw.bitymi&cones=0">
+                <img class="thumb" src="static/thumbs/bonsai.jpg" alt="Bonsai · e3rd raw probe · learned cones OFF" loading="lazy">
+                <div class="text">
+                    <div class="title">Bonsai · learned cones OFF</div>
+                    <div class="meta"><span class="size">22 MB</span> · Mip-NeRF 360 · same bundle opened with <code>?cones=0</code> · all 92k surfels drawn · 32.57 dB / LPIPS 0.168 · 1131 FPS (5090, CUDA)</div>
+                </div>
+            </a>
             <a class="demo" data-folder="tnt" data-scene="train_e3rdraw" data-hd-mb="28" data-true-mb="28" data-bc7-single="train_e3rdraw.bitymi"
                data-astc-hd="train_e3rdraw_astc.bitymi" data-astc-lite="train_e3rdraw_astc.bitymi" data-astc-classic="train_e3rdraw_astc.bitymi" data-astc-mb="28"
                href="viewer/index.html?bundle=https://huggingface.co/datasets/Nilkel/bitymi-demos/resolve/main/tnt/train_e3rdraw.bitymi">
