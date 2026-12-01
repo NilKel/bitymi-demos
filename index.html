@@ -1707,6 +1707,18 @@
                     <div class="meta">drag the divider to compare the CT with the MRI warped onto it · orbit either side and the other follows · CT 98 MB / 32.51 dB · warped MRI 61 MB / 39.03 dB (training views)</div>
                 </div>
             </a>
+            <!-- CT vs warped-MRI split slider (2026-12-01): same heart-slider/ page, both bundles baked on the same 100-camera rig with the same
+                 cut (notch around the annotations) and the HiP-CT segmentations stained and exempt from the clip (urethra red, others green / blue / yellow);
+                 both ship learned per-surfel visibility cones (viewer panel toggle "Learned cones"), A100 bake bench: CT 34.21 dB / 493 FPS with 34 % of
+                 570k surfels alive, MRI 36.25 dB / 825 FPS with 31 % of 308k. -->
+            <a class="demo" data-invariant="true"
+               href="heart-slider/index.html?left=https%3A%2F%2Fhuggingface.co%2Fdatasets%2FNilkel%2Fbitymi-demos%2Fresolve%2Fmain%2Fhimalaya_prostate%2Fhim25005_ct_ds3_4k_he_st_cones_e3rdraw.bitymi&amp;right=https%3A%2F%2Fhuggingface.co%2Fdatasets%2FNilkel%2Fbitymi-demos%2Fresolve%2Fmain%2Fhimalaya_prostate%2Fhim25005_mri_e7_st_cones_e3rdraw.bitymi&amp;left_label=CT%20%C2%B7%20ds3%204k%20%C2%B7%20H%26E%20%C2%B7%20stained&amp;right_label=MRI%20%C2%B7%20warped%20to%20CT%20%C2%B7%20stained&amp;title=HIM-25-005%3A%20CT%20vs%20warped%20MRI%2C%20stained%20annotations">
+                <img class="thumb" src="static/thumbs/him25005_ct_vs_mri_stained_cones.jpg" alt="HIM-25-005 CT vs warped MRI with stained annotations and learned visibility cones · camera-synced split slider" loading="lazy">
+                <div class="text">
+                    <div class="title">🔀 Prostate CT ↔ warped MRI · stained annotations · cones (HIM-25-005) · split-slider</div>
+                    <div class="meta">drag the divider to compare the H&amp;E-coloured CT with the MRI warped onto it · segmentations (urethra red, others green / blue / yellow) stay whole inside the clipped notch on both sides · learned visibility cones on both · CT 96 MB / 34.21 dB / 493 FPS · warped MRI 68 MB / 36.25 dB / 825 FPS (A100 bench, training views)</div>
+                </div>
+            </a>
             <!-- MRI split slider: reuses heart-slider/ (generic left/right/labels/title params,
                  camera relay between the two viewer iframes). Both MRI captures share the CT rig. -->
             <a class="demo" data-invariant="true"
