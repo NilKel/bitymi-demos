@@ -1,0 +1,30 @@
+{
+ "type": "bitymi-histo-overlay",
+ "version": 1,
+ "label": "H&E section A3",
+ "section": "A3",
+ "mesh": "him25005_ct_histo_a3_cones_e3rdraw.histo.bin",
+ "texture": "him25005_ct_histo_a3_cones_e3rdraw.histo.webp",
+ "normal": [
+  0.0,
+  0.0,
+  1.0
+ ],
+ "voxel": 0.0017639097648206588,
+ "bias": 0.002645864647230988,
+ "n_vertices": 72105,
+ "n_triangles": 142222,
+ "texture_size": [
+  1764,
+  1404
+ ],
+ "norm": {
+  "scale": 0.05177006823258567,
+  "center_mm": [
+   0.959388434780091,
+   -0.3194320778725328,
+   -3.559401296627344
+  ],
+  "source": "estimated from the splats (A2-calibrated cut-face statistics; spread 0.12 %)"
+ }
+}
